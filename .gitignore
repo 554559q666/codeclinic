@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.test_tmp/
+
+# 运行期产生的内容不进入 Git；提交压缩包时可按课程要求另行附演示数据。
+data/*
+!data/.gitkeep
